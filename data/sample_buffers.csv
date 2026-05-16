@@ -1,0 +1,9 @@
+buffer_id,product_id,product_name,adu,dlt,lead_time_factor,variability_factor,order_cycle,moq,rounding_unit,on_hand,incoming_dlt_qty,qualified_demand,qty_in_progress,replenishment_method,item_type,supplier_id,supplier_name,uom,storage_limit
+BUF-001,PROD-A,Pump Motor 5HP,10.0,14,0.5,0.5,7,50,10,120,40,80,0,replenish,purchased,SUP-01,Acme Motors,units,0
+BUF-002,PROD-B,Filter Cartridge 2in,50.0,7,0.5,0.25,3,100,50,800,200,300,0,replenish,purchased,SUP-02,FilterPro,units,0
+BUF-003,PROD-C,Control Board v3,5.0,21,1.0,0.75,14,10,1,30,0,60,10,replenish,purchased,SUP-03,ElectroParts,units,0
+BUF-004,PROD-D,Steel Bracket 200mm,25.0,10,0.5,0.5,5,200,100,150,100,200,0,replenish,purchased,SUP-04,MetalWorks,units,0
+BUF-005,PROD-E,Assembly Kit Omega,3.0,30,1.0,0.5,21,5,1,0,15,20,5,replenish,manufactured,SUP-05,Internal MFG,kits,0
+BUF-006,PROD-F,O-Ring Pack 50mm,100.0,5,0.25,0.25,2,500,500,2000,1000,800,0,replenish,purchased,SUP-06,SealMaster,packs,0
+BUF-007,PROD-G,Hydraulic Hose 1m,15.0,12,0.5,0.5,7,20,5,80,30,120,0,replenish,purchased,SUP-01,Acme Motors,meters,0
+BUF-008,PROD-H,Sensor Module A2,8.0,18,1.0,0.75,10,5,1,45,10,70,0,replenish,purchased,SUP-03,ElectroParts,units,0

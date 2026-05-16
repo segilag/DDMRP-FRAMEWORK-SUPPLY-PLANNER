@@ -1,0 +1,30 @@
+{
+  "PROD-E": {
+    "production_delay": 5,
+    "components": [
+      {
+        "product_id": "PROD-A",
+        "item_type": "purchased",
+        "qty_per": 1,
+        "buffer_id": "BUF-001"
+      },
+      {
+        "product_id": "PROD-D",
+        "item_type": "purchased",
+        "qty_per": 4,
+        "buffer_id": "BUF-004"
+      }
+    ]
+  },
+  "PROD-G": {
+    "production_delay": 0,
+    "components": [
+      {
+        "product_id": "PROD-F",
+        "item_type": "purchased",
+        "qty_per": 2,
+        "buffer_id": "BUF-006"
+      }
+    ]
+  }
+}
